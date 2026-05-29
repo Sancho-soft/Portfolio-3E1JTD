@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aldren Louie L. Reyes — Developer & Digital Product Creator</title>
+  <meta name="description"
+    content="Portfolio of Aldren Louie L. Reyes — a full-stack developer and digital product creator specializing in scalable software systems, clean architecture, and user-centered design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- SCROLL PROGRESS BAR -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>Sancho-Archives<span class="logo-bracket"> /&gt;</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow--1"></div>
+    <div class="hero-glow hero-glow--2"></div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal">Aldren Louie L. Reyes</h1>
+      <div class="hero-title-wrapper reveal">
+        <span class="hero-title-static">I build </span>
+        <span class="hero-title-dynamic" id="typingText"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <p class="hero-desc reveal">Full-Stack Developer & Digital Product Creator building scalable systems across .NET,
+        Laravel, Flutter, and Python with clean architecture and user-centered design.</p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-scroll-indicator reveal">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm Aldren Louie L. Reyes — a full-stack developer and digital product creator passionate about turning
+            complex problems into elegant, user-friendly solutions. With hands-on experience across C#/.NET,
+            Laravel/PHP, Flutter/Dart, and Python, I build products that are not just functional — they're experiences.
+          </p>
+          <p>From enterprise-grade lending platforms and water billing systems to real-time communication apps and
+            mobile student trackers, I approach every project with the same commitment to clean architecture and
+            attention to detail. I also have a strong background in PC hardware, networking, and system troubleshooting.
+          </p>
+          <p>When I'm not coding, I'm exploring new technologies, collaborating with fellow developers, and pushing the
+            boundaries of what software can do.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-number" data-target="33">0</span><span class="stat-symbol">+</span>
+              <span class="stat-label">Repositories</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="8">0</span><span class="stat-symbol">+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number" data-target="15">0</span><span class="stat-symbol"></span>
+              <span class="stat-label">Followers</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image reveal">
+          <div class="about-image-frame">
+            <div class="about-image-placeholder">
+              <img src="../Profile/Profile-1.png" alt="Aldren Louie L. Reyes" class="about-profile-img">
+            </div>
+            <div class="about-image-border"></div>
+          </div>
+          <div class="about-float-card about-float-card--1">
+            <span class="float-dot"></span> Available for work
+          </div>
+          <div class="about-float-card about-float-card--2">
+            <span class="float-icon">&#9883;</span> Clean Code Advocate
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02</span>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M17 8l4 4-4 4M7 8L3 12l4 4M14 4l-4 16" />
+              </svg>
+            </div>
+            <h3>Backend Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">C#</span>
+            <span class="skill-tag">.NET / ASP.NET Core</span>
+            <span class="skill-tag">WinForms</span>
+            <span class="skill-tag">PHP / Laravel</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">SignalR</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+              </svg>
+            </div>
+            <h3>Frontend Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Flutter / Dart</span>
+            <span class="skill-tag">Blade Templates</span>
+            <span class="skill-tag">Responsive Design</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 7V4h16v3M9 20h6M12 4v16" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3>Database & Architecture</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">SQL Server</span>
+            <span class="skill-tag">Firebase</span>
+            <span class="skill-tag">Database Design</span>
+            <span class="skill-tag">Clean Architecture</span>
+            <span class="skill-tag">Entity Framework</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3>Tools & Workflow</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Git & GitHub</span>
+            <span class="skill-tag">Visual Studio</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Android Studio</span>
+            <span class="skill-tag">HTMX</span>
+            <span class="skill-tag">PC Hardware & Networking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Project Category Filters -->
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="dotnet">.NET / C#</button>
+        <button class="filter-btn" data-filter="laravel">Laravel / PHP</button>
+        <button class="filter-btn" data-filter="flutter">Flutter / Dart</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+      </div>
+
+      <div class="projects-list">
+
+        <!-- Project 1 -->
+        <article class="project-card reveal" id="project-lendvault" data-category="dotnet">
+          <div class="project-card-inner">
+            <div class="project-preview">
+              <div class="project-preview-screen">
+                <div class="preview-topbar">
+                  <span class="preview-dot"></span><span class="preview-dot"></span><span class="preview-dot"></span>
+                </div>
+                <div class="preview-content preview-content--lendvault">
+                  <div class="preview-sidebar">
+                    <div class="preview-sidebar-item active"></div>
+                    <div class="preview-sidebar-item"></div>
+                    <div class="preview-sidebar-item"></div>
+                    <div class="preview-sidebar-item"></div>
+                  </div>
+                  <div class="preview-main">
+                    <div class="preview-header-bar"></div>
+                    <div class="preview-grid-row">
+                      <div class="preview-card-mini"></div>
+                      <div class="preview-card-mini"></div>
+                      <div class="preview-card-mini"></div>
+                    </div>
+                    <div class="preview-table">
+                      <div class="preview-table-row"></div>
+                      <div class="preview-table-row"></div>
+                      <div class="preview-table-row"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-label">Featured Project</span>
+              <h3 class="project-name">LendVault</h3>
+              <div class="project-desc-card">
+                <p>A comprehensive loan management system with role-based access control, two-step disbursement
+                  workflows, customer management, and automated receipt generation. Built with a secure authentication
+                  layer and clean architecture patterns.</p>
+              </div>
+              <div class="project-tech">
+                <span>C#</span><span>.NET</span><span>WinForms</span><span>MySQL</span><span>Repository Pattern</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Sancho-soft" class="project-link" aria-label="View LendVault source code"
+                  target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card project-card--reverse reveal" id="project-maicord" data-category="flutter">
+          <div class="project-card-inner">
+            <div class="project-preview">
+              <div class="project-preview-screen">
+                <div class="preview-topbar">
+                  <span class="preview-dot"></span><span class="preview-dot"></span><span class="preview-dot"></span>
+                </div>
+                <div class="preview-content preview-content--maicord">
+                  <div class="preview-sidebar preview-sidebar--dark">
+                    <div class="preview-server-icon"></div>
+                    <div class="preview-server-icon active"></div>
+                    <div class="preview-server-icon"></div>
+                  </div>
+                  <div class="preview-channels">
+                    <div class="preview-channel-item"></div>
+                    <div class="preview-channel-item active"></div>
+                    <div class="preview-channel-item"></div>
+                  </div>
+                  <div class="preview-chat">
+                    <div class="preview-message">
+                      <div class="preview-avatar"></div>
+                      <div class="preview-msg-lines">
+                        <div class="preview-msg-line short"></div>
+                        <div class="preview-msg-line"></div>
+                      </div>
+                    </div>
+                    <div class="preview-message">
+                      <div class="preview-avatar"></div>
+                      <div class="preview-msg-lines">
+                        <div class="preview-msg-line"></div>
+                      </div>
+                    </div>
+                    <div class="preview-message">
+                      <div class="preview-avatar"></div>
+                      <div class="preview-msg-lines">
+                        <div class="preview-msg-line short"></div>
+                        <div class="preview-msg-line"></div>
+                        <div class="preview-msg-line short"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-label">Featured Project</span>
+              <h3 class="project-name">Keitask</h3>
+              <div class="project-desc-card">
+                <p>A student progress tracker mobile application built with Flutter and Dart. Features task management,
+                  progress visualization, and an intuitive UI designed to help students stay on top of their academic
+                  goals.</p>
+              </div>
+              <div class="project-tech">
+                <span>Flutter</span><span>Dart</span><span>Firebase</span><span>Mobile</span><span>Material
+                  Design</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Sancho-soft/Keitask---Student-Progress-Tracker" class="project-link"
+                  aria-label="View Keitask source code" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card reveal" id="project-sentinel" data-category="flutter">
+          <div class="project-card-inner">
+            <div class="project-preview">
+              <div class="project-preview-screen">
+                <div class="preview-topbar">
+                  <span class="preview-dot"></span><span class="preview-dot"></span><span class="preview-dot"></span>
+                </div>
+                <div class="preview-content preview-content--portfolio">
+                  <div class="preview-hero-block">
+                    <div class="preview-hero-text"></div>
+                    <div class="preview-hero-text short"></div>
+                    <div class="preview-hero-btn"></div>
+                  </div>
+                  <div class="preview-cards-row">
+                    <div class="preview-feature-card"></div>
+                    <div class="preview-feature-card"></div>
+                    <div class="preview-feature-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-label">Featured Project</span>
+              <h3 class="project-name">SENTINEL — EIRS</h3>
+              <div class="project-desc-card">
+                <p>A Smart Incident Reporting & Response System built with Flutter. Enables real-time incident logging,
+                  tracking, and response coordination with a clean mobile-first interface designed for rapid deployment.
+                </p>
+              </div>
+              <div class="project-tech">
+                <span>Flutter</span><span>Dart</span><span>Firebase</span><span>Mobile</span><span>Real-time</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Sancho-soft/SENTINEL---EIRS" class="project-link"
+                  aria-label="View SENTINEL source code" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card project-card--reverse reveal" id="project-shs" data-category="laravel">
+          <div class="project-card-inner">
+            <div class="project-preview">
+              <div class="project-preview-screen">
+                <div class="preview-topbar">
+                  <span class="preview-dot"></span><span class="preview-dot"></span><span class="preview-dot"></span>
+                </div>
+                <div class="preview-content preview-content--lendvault">
+                  <div class="preview-sidebar">
+                    <div class="preview-sidebar-item active"></div>
+                    <div class="preview-sidebar-item"></div>
+                    <div class="preview-sidebar-item"></div>
+                  </div>
+                  <div class="preview-main">
+                    <div class="preview-header-bar"></div>
+                    <div class="preview-grid-row">
+                      <div class="preview-card-mini"></div>
+                      <div class="preview-card-mini"></div>
+                    </div>
+                    <div class="preview-table">
+                      <div class="preview-table-row"></div>
+                      <div class="preview-table-row"></div>
+                      <div class="preview-table-row"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-label">Featured Project</span>
+              <h3 class="project-name">SHS Enrollment — NextGen</h3>
+              <div class="project-desc-card">
+                <p>A full-featured Senior High School enrollment system with integrated student management, section
+                  assignment, and report generation. Built collaboratively using Laravel and Blade templating for a
+                  modern web experience.</p>
+              </div>
+              <div class="project-tech">
+                <span>Laravel</span><span>PHP</span><span>Blade</span><span>MySQL</span><span>Bootstrap</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Sancho-soft/SHS-Enrollment-System---NextGen-Full-system-Integration"
+                  class="project-link" aria-label="View SHS Enrollment source code" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Other Notable Projects -->
+        <div class="other-projects-header reveal">
+          <h3>Other Notable Projects</h3>
+          <p>A selection of other systems and apps I've built</p>
+        </div>
+        <div class="other-projects-grid">
+          <a href="https://github.com/Sancho-soft/MAWASA---Water-Billing-System" target="_blank" class="mini-project reveal" id="project-mawasa" data-category="laravel">
+            <div class="mini-project-top">
+              <svg class="mini-project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <svg class="mini-project-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </div>
+            <h4>MAWASA Water Billing</h4>
+            <p>Water billing and management system with customer tracking and payment processing.</p>
+            <div class="mini-project-tech"><span>Laravel</span><span>Blade</span><span>MySQL</span></div>
+          </a>
+          <a href="https://github.com/Sancho-soft/IT-15-ClientSphere-System-CRM" target="_blank" class="mini-project reveal" id="project-crm" data-category="laravel">
+            <div class="mini-project-top">
+              <svg class="mini-project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <svg class="mini-project-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </div>
+            <h4>ClientSphere CRM</h4>
+            <p>Customer Relationship Management system with client tracking and analytics dashboard.</p>
+            <div class="mini-project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </a>
+          <a href="https://github.com/Sancho-soft/MAIKCORD---A-Alternative-Inspired-Teamspeak-Discord-Application" target="_blank" class="mini-project reveal" id="project-maikcord" data-category="dotnet">
+            <div class="mini-project-top">
+              <svg class="mini-project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <svg class="mini-project-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </div>
+            <h4>Maikcord</h4>
+            <p>A Discord/Teamspeak-inspired real-time communication platform with voice and text channels.</p>
+            <div class="mini-project-tech"><span>ASP.NET</span><span>SignalR</span><span>WebRTC</span></div>
+          </a>
+          <a href="https://github.com/Sancho-soft/STAYEASE-Hotel-Management" target="_blank" class="mini-project reveal" id="project-stayease" data-category="python">
+            <div class="mini-project-top">
+              <svg class="mini-project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <svg class="mini-project-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </div>
+            <h4>StayEase Hotel</h4>
+            <p>Hotel management system with room booking, guest records, and billing automation.</p>
+            <div class="mini-project-tech"><span>Python</span><span>Tkinter</span><span>SQLite</span></div>
+          </a>
+          <a href="https://github.com/Sancho-soft/IT12---REPAIR-SYSTEM-REVISED" target="_blank" class="mini-project reveal" id="project-repair" data-category="laravel">
+            <div class="mini-project-top">
+              <svg class="mini-project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <svg class="mini-project-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </div>
+            <h4>Repair System</h4>
+            <p>Service repair tracking system with job orders, technician assignment, and status monitoring.</p>
+            <div class="mini-project-tech"><span>Laravel</span><span>PHP</span><span>MySQL</span></div>
+          </a>
+          <a href="https://github.com/Sancho-soft/Foodie-Frendly-Revised" target="_blank" class="mini-project reveal" id="project-foodie" data-category="laravel">
+            <div class="mini-project-top">
+              <svg class="mini-project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <svg class="mini-project-link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+            </div>
+            <h4>Foodie Friendly</h4>
+            <p>A food discovery and ordering platform with restaurant listings and menu browsing.</p>
+            <div class="mini-project-tech"><span>Laravel</span><span>Blade</span><span>MySQL</span></div>
+          </a>
+        </div>
+
+        <div class="view-all-wrapper reveal">
+          <a href="https://github.com/Sancho-soft?tab=repositories" target="_blank" class="btn btn-outline">View All 33 Repositories</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE TIMELINE SECTION -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04</span>
+        <h2 class="section-title">Journey & Experience</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2026</span>
+            <h4>Enterprise Systems & Full-Stack Mastery</h4>
+            <p>Built LendVault loan management platform with C#/.NET, ClientSphere CRM, and advanced Laravel systems including SHS Enrollment and MAWASA Water Billing. Expanded into real-time communication with Maikcord.</p>
+            <div class="timeline-tags"><span>C#</span><span>Laravel</span><span>ASP.NET</span><span>MySQL</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025</span>
+            <h4>Mobile Development & Flutter</h4>
+            <p>Dove into cross-platform mobile development with Flutter & Dart. Built Keitask student tracker, SENTINEL incident reporting system, social media clones, and numerous Flutter applications with Firebase integration.</p>
+            <div class="timeline-tags"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Mobile</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025</span>
+            <h4>Web Development & Laravel</h4>
+            <p>Developed multiple web-based systems using Laravel and PHP including repair management, hardware inventory, and food ordering platforms. Learned HTMX for dynamic server-rendered UIs.</p>
+            <div class="timeline-tags"><span>PHP</span><span>Laravel</span><span>HTMX</span><span>Blade</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Ongoing</span>
+            <h4>PC Hardware & Networking</h4>
+            <p>Hands-on experience with PC building, repair & optimization, network diagnostics, router configuration, malware removal, and hardware troubleshooting. A tech enthusiast at heart.</p>
+            <div class="timeline-tags"><span>Hardware</span><span>Networking</span><span>Troubleshooting</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-content reveal">
+        <p class="contact-text">I'm currently open to new opportunities and collaborations. Whether you have a project
+          idea, a question, or just want to connect — my inbox is always open.</p>
+        <a href="mailto:your.email@example.com" class="btn btn-primary btn-lg" id="contactBtn">Say Hello</a>
+        <div class="contact-socials">
+          <a href="https://github.com/Sancho-soft" class="social-link" aria-label="GitHub Profile" target="_blank">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn Profile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="mailto:your.email@example.com" class="social-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed & Built by <strong>Aldren Louie L. Reyes</strong></p>
+      <p class="footer-sub">2026. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- TERMINAL BUTTON -->
+  <button class="terminal-toggle" id="terminalToggle" aria-label="Open Developer Console" title="Press '/' or Click to open terminal">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M4 17l6-6-6-6M12 19h8" />
+    </svg>
+    <span class="terminal-tooltip">Press <code>/</code></span>
+  </button>
+
+  <!-- TERMINAL DRAWER OVERLAY -->
+  <div class="terminal-drawer" id="terminalDrawer">
+    <div class="terminal-header">
+      <div class="terminal-header-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="terminal-title-icon">
+          <path d="M4 17l6-6-6-6M12 19h8" />
+        </svg>
+        <span>Developer Console</span>
+      </div>
+      <div class="terminal-controls">
+        <span class="terminal-control-btn terminal-control-btn--clear" title="Clear Console" id="terminalClearBtn"></span>
+        <span class="terminal-control-btn terminal-control-btn--close" title="Close Console" id="terminalCloseBtn"></span>
+      </div>
+    </div>
+    <div class="terminal-body" id="terminalBody">
+      <div class="terminal-line system-msg">Aldren Reyes - Interactive Developer Portfolio Console [v1.0.0]</div>
+      <div class="terminal-line system-msg">Type <span class="highlight">help</span> to view all available commands. Press <span class="highlight">Esc</span> to close.</div>
+      <div class="terminal-output" id="terminalOutput"></div>
+      <div class="terminal-input-row">
+        <span class="terminal-prompt">sanchosoft:~$</span>
+        <input type="text" class="terminal-input" id="terminalInput" autocomplete="off" spellcheck="false" />
+      </div>
+    </div>
+  </div>
+
+  <!-- CURSOR FOLLOWER -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
